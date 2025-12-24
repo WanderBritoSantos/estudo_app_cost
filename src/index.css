@@ -1,0 +1,25 @@
+
+*{
+  padding:x;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Open Sans', 'sans-serif';
+}
+
+html, body, #root{
+  background-color: #efefef;
+  height: 100%;
+}
+
+.ulMain{
+  display: flex;
+  list-style: none;
+
+  li{
+    padding-right: 1em;
+  }
+}
+
+
+
+
